@@ -1,0 +1,89 @@
+JSON
+{
+    "meta": {
+        "language": "vi",
+        "default_speed_wpm": 155,
+        "tone": "kịch tính",
+        "genre": "sinh tồn",
+        "target_duration": "bám full",
+        "duration_s": 120,
+        "timing_mode": "seconds",
+        "rules_applied": [
+            "hard_duration_cap",
+            "anti_drift",
+            "no_hallucination",
+            "on_screen_alignment",
+            "value_density",
+            "hook_setup_escalation_payoff",
+            "self_check_and_fix"
+        ]
+    },
+    "segments": [
+        {
+            "t": 0,
+            "say": "Giữa lòng sông xuất hiện một hòn đảo bí ẩn, nơi cất giấu hố nước đen ngòm được mệnh danh là tử địa đầm lầy.",
+            "speed_wpm": 150,
+            "note": "HOOK: Bối cảnh bí ẩn (00:00)"
+        },
+        {
+            "t": 10,
+            "say": "Dòng nước đen kịt, không khí u ám như hang ổ cá sấu, cùng mùi hôi thối nồng nặc đang thử thách thần kinh của cả nhóm.",
+            "speed_wpm": 160,
+            "note": "SETUP: Rủi ro & Môi trường (00:10-00:25)"
+        },
+        {
+            "t": 22,
+            "say": "Bất chấp cảm giác rợn người, quyết định lội xuống dòng nước đục ngầu này là cách duy nhất để tiếp cận những chiếc bẫy bí mật.",
+            "speed_wpm": 165,
+            "note": "ESCALATION: Hành động dấn thân (00:22)"
+        },
+        {
+            "t": 36,
+            "say": "Phát hiện biến động mạnh! Chiếc lờ rung lắc dữ dội, chắc chắn bên trong đang giam giữ một sinh vật không hề nhỏ.",
+            "speed_wpm": 180,
+            "note": "TENSION: Kiểm tra bẫy (00:36)"
+        },
+        {
+            "t": 48,
+            "say": "Cảm giác nặng trĩu tay khi kéo lưới lên. Không phải cá, thứ đang vùng vẫy kia là một quái thú đầm lầy thực thụ!",
+            "speed_wpm": 185,
+            "note": "BUILD-UP: Kéo bẫy nặng (00:48)"
+        },
+        {
+            "t": 60,
+            "say": "Choáng váng! Một cụ ếch đồng thành tinh! Kích thước khổng lồ với lớp da vàng óng ánh, to vượt xa sức tưởng tượng.",
+            "speed_wpm": 175,
+            "note": "REVEAL 1: Ếch khổng lồ (01:00)"
+        },
+        {
+            "t": 72,
+            "say": "Nhìn cơ bắp cuồn cuộn và cái bụng trắng phau này xem. Đây chính là cực phẩm hiếm có khó tìm của vùng rừng thiêng nước độc.",
+            "speed_wpm": 160,
+            "note": "VALUE: Chiêm ngưỡng chiến lợi phẩm (01:12)"
+        },
+        {
+            "t": 88,
+            "say": "Chưa dừng lại ở đó. Khoảnh khắc đổ chiếc can nhựa ra mới thực sự gây bùng nổ. Vô mánh rồi anh em ơi!",
+            "speed_wpm": 190,
+            "note": "ESCALATION: Đổ thùng lươn (01:28)"
+        },
+        {
+            "t": 98,
+            "say": "Hàng chục con lươn rừng lúc nhúc tràn ra. Dù một số bị ngộp do bẫy sâu, nhưng số lượng này thực sự là một gia tài.",
+            "speed_wpm": 170,
+            "note": "REALITY: Đánh giá tình trạng (01:38)"
+        },
+        {
+            "t": 108,
+            "say": "Hãy nhìn con lươn chúa này, to và dài như một con rắn nước. Đúng chuẩn lươn rừng tự nhiên trăm phần trăm.",
+            "speed_wpm": 165,
+            "note": "HIGHLIGHT: Lươn chúa (01:48)"
+        },
+        {
+            "t": 115,
+            "say": "Một chuyến đi săn đầy rủi ro nhưng cái kết quá rực rỡ cho đội thám hiểm.",
+            "speed_wpm": 150,
+            "note": "PAYOFF: Kết đọng (End < 120s)"
+        }
+    ]
+}

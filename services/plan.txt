@@ -1,0 +1,12 @@
+Tạo extention chrome để nhập promt gemini và gửi kết quả về server (bạn cần tạo file extension chrome và server_gemini.py để nhận kết quả)
+1. thao tác trên extentions chrome:
+- Tạo đoạn chat mới: gds-label-l
+- Nhập promt: <p>...</p>
+- Gửi: class=mat-icon notranslate send-button-icon icon-filled gds-icon-xl google-symbols mat-ligature-font mat-icon-no-color, name=send
+- Đang xử lý: class=class="mat-icon notranslate icon-filled ng-tns-c1896696655-5 gds-icon-xl google-symbols mat-ligature-font mat-icon-no-color", name=stop
+- lấy kết quả mới nhất: mat-icon notranslate embedded-copy-icon gds-icon-l google-symbols mat-ligature-font mat-icon-no-color
+- gửi về server_gemini
+2. server_gemini:
+- Nhận request yêu cầu tạo promt (promt.txt)
+- gửi promt cho extention
+- nhận kết quả và respone lại client

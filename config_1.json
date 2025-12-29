@@ -1,0 +1,635 @@
+[
+  {
+    "name": "trang_khoi_dau",
+    "page": {
+      "any_of_text": [
+        "Roam the World, Connect the People"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          541,
+          1751
+        ],
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "id_app",
+    "page": {
+      "any_of_text": [
+        "dgwegdgggfrjjyjds"
+      ],
+      "pkg_any": [
+        "com.dapp.metablox"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          540,
+          1905
+        ],
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "Trang_chon_vi",
+    "page": {
+      "any_of_text": [
+        "Wallet found on this device"
+      ]
+    },
+    "actions": [
+      {
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "proccessing",
+    "page": {
+      "any_of_text": [
+        "Processing..."
+      ]
+    },
+    "actions": [
+      {
+        "sleep": 1000
+      }
+    ]
+  },
+  {
+    "name": "trang_chu",
+    "page": {
+      "any_of_text": [
+        "Finish Set up"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          729,
+          1973
+        ],
+        "sleep": 4000
+      }
+    ]
+  },
+  {
+    "name": "trang_chu_qc",
+    "page": {
+      "any_of_ids": [
+        "com.dapp.metablox:id/iv_active_close"
+      ]
+    },
+    "dont_have_text": [
+      "Finish Set up"
+    ],
+    "actions": [
+      {
+        "tap_abs": [
+          960,
+          475
+        ],
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "unable_to_watch_ad",
+    "page": {
+      "any_of_text": [
+        "My Rewards"
+      ],
+      "dont_have_text": [
+        "Watch"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          964,
+          2163
+        ],
+        "sleep": 1000
+      }
+    ]
+  },
+  {
+    "name": "unable_to_watch_ad_restart",
+    "page": {
+      "any_of_text": [
+        "Oops!",
+        "No ads are available at the moment. Please try again later.",
+        "Wallet information verification failed, please try again",
+        "Mintegral Privacy Policy",
+        "Pornography & Violence",
+        "Pinch to zoom and explore network nodes on the map",
+        "Search for Miner or WiFi"
+      ]
+    },
+    "actions": [
+      {
+        "start_pkg": "com.dapp.metablox",
+        "stop": true,
+        "monkey": true,
+        "wait_s": 0.8
+      },
+      {
+        "sleep": 1000
+      }
+    ]
+  },
+  {
+    "name": "trang_click_watch",
+    "page": {
+      "any_of_text": [
+        "My Rewards"
+      ]
+    },
+    "actions": [
+      {
+        "check_point": true,
+        "checkpoint_delay_ms": 1000,
+        "tap_abs": [
+          891,
+          852
+        ],
+        "sleep": 1000
+      },
+      {
+        "tap_abs": [
+          240,
+          293
+        ],
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "confirm_watch_ads",
+    "page": {
+      "any_of_text": [
+        "Watch Ad",
+        "Bonus Rewards"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          562,
+          1918
+        ],
+        "sleep": 200
+      },
+      {
+        "await_page": {
+          "name": "trang_click_watch",
+          "timeout_s": 240,
+          "nonblocking": true,
+          "restart_app": true
+        }
+      },
+      {
+        "if_not_page": {
+          "page_name": "im_not_robot",
+          "sleep": 30000
+        }
+      }
+    ]
+  },
+  {
+    "name": "got_it",
+    "page": {
+      "any_of_text": [
+        "Got it!"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          530,
+          1878
+        ],
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "link_your_accont_to_play",
+    "page": {
+      "any_of_text": [
+        "Link Your Account to Play"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          288,
+          1933
+        ],
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "home",
+    "page": {
+      "pkg_any": [
+        "com.zte.mifavor.launcher"
+      ],
+      "any_of_text": [
+        "Your computer or network may be sending automated queries"
+      ]
+    },
+    "actions": [
+      "resume app",
+      {
+        "sleep": 500
+      }
+    ]
+  },
+  {
+    "name": "opps_wallet_info_verification_failed",
+    "page": {
+      "any_of_text": [
+        "Wallet information verification failed, please try again"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          540,
+          1375
+        ],
+        "sleep": 500
+      }
+    ]
+  },
+  {
+    "name": "ops_retry_with_stable_connection",
+    "page": {
+      "any_of_text": [
+        "The reward didn't come through right away. please retry with a stable connection"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          540,
+          1375
+        ],
+        "sleep": 500
+      }
+    ]
+  },
+  {
+    "name": "ads_confirm_to_close",
+    "page": {
+      "any_of_text": [
+        "You will not be rewarded after closing the window",
+        "Confirm to close?"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          337,
+          1289
+        ],
+        "sleep": 5000
+      }
+    ]
+  },
+  {
+    "name": "ads_confirm_to_close_2",
+    "page": {
+      "any_of_text": [
+        "Mintegral Privacy Policy",
+        "Pornography & Violence"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          948,
+          741
+        ],
+        "sleep": 1000
+      }
+    ]
+  },
+  {
+    "name": "see next",
+    "page": {
+      "any_of_text": [
+        "see next"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          522,
+          1496
+        ],
+        "sleep": 1000
+      }
+    ]
+  },
+  {
+    "name": "Rewward Details",
+    "page": {
+      "any_of_text": [
+        "Reward Details",
+        "Event"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          103,
+          150
+        ],
+        "sleep": 1000
+      }
+    ]
+  },
+  {
+    "name": "Whitelist",
+    "page": {
+      "any_of_text": [
+        "Withdraw Password",
+        "Inser Your Wallet"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          103,
+          150
+        ],
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "Roam features",
+    "page": {
+      "any_of_text": [
+        "Roam Features"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          729,
+          1973
+        ],
+        "sleep": 4000
+      }
+    ]
+  },
+  {
+    "name": "Cancel",
+    "page": {
+      "any_of_ids": [
+        "com.dapp.metablox:id/rtv_cancel"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          281,
+          1937
+        ],
+        "sleep": 4000
+      },
+      {
+        "tap_abs": [
+          323,
+          1199
+        ],
+        "sleep": 4000
+      }
+    ]
+  },
+  {
+    "name": "Finishing Set Up",
+    "page": {
+      "any_of_text": [
+        "Finishing Set Up"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          323,
+          1199
+        ],
+        "sleep": 4000
+      }
+    ]
+  },
+  {
+    "name": "qc_get",
+    "page": {
+      "any_of_text": [
+        "Interested",
+        "Not interested"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          1000,
+          75
+        ],
+        "sleep": 100
+      },
+      {
+        "tap_abs": [
+          992,
+          150
+        ],
+        "sleep": 100
+      },
+      {
+        "tap_abs": [
+          992,
+          150
+        ],
+        "sleep": 3000
+      }
+    ]
+  },
+  {
+    "name": "qc_skip_comfrirm",
+    "page": {
+      "any_of_text": [
+        "Skip Video?",
+        "You will lose your reward."
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          732,
+          1176
+        ],
+        "sleep": 3000
+      }
+    ]
+  },
+  {
+    "name": "CoinEx",
+    "page": {
+      "any_of_text": [
+        "CoinEx"
+      ]
+    },
+    "actions": [
+      "kill_and_open_app",
+      {
+        "sleep": 4000
+      }
+    ]
+  },
+  {
+    "name": "SSR warning",
+    "page": {
+      "any_of_text": [
+        "SSRM Warning"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          541,
+          1174
+        ],
+        "sleep": 3000
+      }
+    ]
+  },
+  {
+    "name": "account",
+    "page": {
+      "any_of_text": [
+        "My Account",
+        "My Miner",
+        "My Stikers",
+        "Referred Friend"
+      ]
+    },
+    "actions": [
+      {
+        "swipe": {
+          "from_to": [
+            51,
+            72,
+            51,
+            9
+          ],
+          "duration": 0.8
+        }
+      },
+      {
+        "sleep": 7000
+      },
+      {
+        "tap_abs": [
+          758,
+          1791
+        ]
+      },
+      {
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "Settings",
+    "page": {
+      "any_of_text": [
+        "Settings"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          508,
+          1043
+        ]
+      },
+      {
+        "sleep": 2000
+      },
+      {
+        "sleep": 2000
+      }
+    ]
+  },
+  {
+    "name": "notice_logout",
+    "page": {
+      "any_of_text": [
+        "Please make sure you have backed up your wallet before logging out.",
+        "Notice"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          798,
+          1329
+        ]
+      },
+      {
+        "sleep": 3000
+      }
+    ]
+  },
+  {
+    "name": "im_not_robot",
+    "page": {
+      "any_of_text": [
+        "I'm not a robot",
+        "reCAPTCHA"
+      ]
+    },
+    "actions": [
+      {
+        "tap_one_in_page": [
+          183,
+          1214,
+          234,
+          1260
+        ]
+      },
+      {
+        "sleep": 2000
+      },
+      {
+        "solve_captcha_2captcha": {
+          "tap_interval_s": 0.3
+        }
+      },
+      {
+        "sleep": 4000
+      },
+      {
+        "tap_rand": [
+          808,
+          1809,
+          1010,
+          1869
+        ],
+        "sleep": 3000
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+    {
+        "action": "tap",
+        "norm_x": 650,
+        "norm_y": 570,
+        "sleep_after": 600
+    },
+    {
+        "action": "input_text",
+        "text": "CZW4FA6R",
+        "sleep_after": 800
+    },
+    {
+        "action": "tap",
+        "norm_x": 880,
+        "norm_y": 575,
+        "sleep_after": 1000
+    }
+]

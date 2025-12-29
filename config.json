@@ -1,0 +1,43 @@
+[
+  {
+    "name": "start_page",
+    "page": {
+      "any_of_text": [
+        "Get started"
+      ]
+    },
+    "actions": [
+      {
+        "tap_abs": [
+          540,
+          1196
+        ]
+      },
+      {
+        "sleep": 1000
+      }
+    ]
+  },
+  {
+    "name": "process_page",
+    "page": {
+      "any_of_ids": [
+        "com.rucaptcha.bot:id/progressBar"
+      ]
+    },
+    "actions": [
+      {
+        "sleep": 1000
+      }
+    ]
+  },
+  {
+    "name": "captcha_page",
+    "page": {},
+    "actions": [
+      {
+        "solve_captcha_2captcha": {}
+      }
+    ]
+  }
+]

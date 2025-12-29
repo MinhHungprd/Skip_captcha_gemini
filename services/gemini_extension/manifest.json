@@ -1,0 +1,29 @@
+{
+    "manifest_version": 3,
+    "name": "Gemini Automation",
+    "version": "1.0",
+    "description": "Automates Gemini interactions via local server",
+    "permissions": [
+        "scripting",
+        "activeTab",
+        "storage"
+    ],
+    "host_permissions": [
+        "https://gemini.google.com/*",
+        "http://localhost:5000/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://gemini.google.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
