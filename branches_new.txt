@@ -1,0 +1,4 @@
+﻿* Skip_captcha_captchaAi
+  backup_master
+  master
+  remotes/origin/master
